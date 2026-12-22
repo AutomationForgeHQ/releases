@@ -12,4 +12,4 @@ The hub and the `forge` CLI install from here through the manifest published in 
 
 Nothing is listed on Fab yet. When something is, it will be linked from [kovati.dev](https://kovati.dev).
 
-Paid plugins are delivered through the [account library](https://app.kovati.dev/plugins/) or the Hub after an entitlement check. Paid builds and debug symbols are not hosted in this public repository.
+Paid plugins are delivered through the [account library](https://app.kovati.dev/library/) or the Hub, to the account that owns them. TerrainForge and SkinForge also have a free Lite tier: any signed-in account can install it from the Hub (Automation Forge 0.4.5 or later, or the Kovati Hub beta). Paid builds, Lite included, and their debug symbols are not hosted in this public repository.
